@@ -7,11 +7,8 @@ For example, say you have an object of an unknown type in Java, and you would li
 So, to give you a code example of this in Java (imagine the object in question is foo) :
 
 `Method method = foo.getClass().getMethod("doSomething", null);`
-
 `method.invoke(foo, null);`
 
 One very common use case in Java is the usage with annotations. JUnit 4, for example, will use reflection to look through your classes for methods tagged with the @Test annotation, and will then call them when running the unit test.
 
 There are some good reflection examples to get you started at http://docs.oracle.com/javase/tutorial/reflect/index.html
-
-And finally, yes, the concepts are pretty much similar in other statically types languages which support reflection (like C#). In dynamically typed languages, the use case described above is less necessary (since the compiler will allow any method to be called on any object, failing at runtime if it does not exist), but the second case of looking for methods which are marked or work in a certain way is still common.
