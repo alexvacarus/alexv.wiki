@@ -1,4 +1,4 @@
-Welcome to the alexv wiki!
+Welcome to Alexutz's wiki!
 
 [Factory-Pattern](https://github.com/alexvacarus/alexv/wiki/Factory-Pattern)
 
