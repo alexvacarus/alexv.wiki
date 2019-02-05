@@ -1,6 +1,6 @@
 **[https://www.hackerrank.com/challenges/java-reflection-attributes/problem ](https://www.hackerrank.com/challenges/java-reflection-attributes/problem )**
 
-The name reflection is used to describe code which is able to inspect other code in the same system (or itself).
+JAVA reflection is a very powerful tool to inspect the attributes of a class in runtime. For example, we can retrieve the list of public fields of a class using getDeclaredMethods().
 
 For example, say you have an object of an unknown type in Java, and you would like to call a 'doSomething' method on it if one exists. Java's static typing system isn't really designed to support this unless the object conforms to a known interface, but using reflection, your code can look at the object and find out if it has a method called 'doSomething' and then call it if you want to.
 
