@@ -10,6 +10,7 @@ So, to give you a code example of this in Java (imagine the object in question i
 
 `method.invoke(foo, null);`
 
-One very common use case in Java is the usage with annotations. JUnit 4, for example, will use reflection to look through your classes for methods tagged with the @Test annotation, and will then call them when running the unit test.
+One very common use case in Java is the usage with annotations. 
+**JUnit 4, for example, will use reflection to look through your classes for methods tagged with the @Test annotation, and will then call them when running the unit test.**
 
 There are some good reflection examples to get you started at http://docs.oracle.com/javase/tutorial/reflect/index.html
