@@ -2,6 +2,8 @@
 It doesn't have a name because there is no need to refer it from within the source code.
 Static blocks are loaded and executed when the class is initialized, they cannot be called by other methods so they don't need a name.
 
+***
+
 ### What is the difference between singleton design pattern and static class?
 **Static** is used in context of a field in a class. For example a class can have a static field or any static method.
 
@@ -15,4 +17,8 @@ Static blocks are loaded and executed when the class is initialized, they cannot
 Other differences:
 * Singleton objects are stored in heap, Static objects are stored in stack;
 * We can clone the Singleton object, but we can not clone the Static class object;
-* Singleton class follows the OOP (object orineted principles) but not Static class;
+* Singleton class follows the OOP (object oriented principles) but not Static class;
+
+***
+
+* We cannot override a static method because in overriding the methods are resolved at runtime whereas static methods are resolved at compile time.
