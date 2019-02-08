@@ -1,5 +1,7 @@
 Welcome to Alexutz's wiki!
 
+[Double](https://github.com/alexvacarus/alexv/wiki/Double)
+
 [Factory-Pattern](https://github.com/alexvacarus/alexv/wiki/Factory-Pattern)
 
 [Reflection](https://github.com/alexvacarus/alexv/wiki/Reflection)
