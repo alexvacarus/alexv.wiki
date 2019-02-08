@@ -1,5 +1,7 @@
 Welcome to Alexutz's wiki!
 
+[Constructors](https://github.com/alexvacarus/alexv/wiki/Constructors)
+
 [Double](https://github.com/alexvacarus/alexv/wiki/Double)
 
 [Factory-Pattern](https://github.com/alexvacarus/alexv/wiki/Factory-Pattern)
