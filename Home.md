@@ -11,3 +11,5 @@ Welcome to Alexutz's wiki!
 [Singleton-Pattern](https://github.com/alexvacarus/alexv/wiki/Singleton-Pattern)
 
 [Static](https://github.com/alexvacarus/alexv/wiki/Static)
+
+[Two_Three-Tier-Architecture](https://github.com/alexvacarus/alexv/wiki/Two_Three-Tier-Architecture)
