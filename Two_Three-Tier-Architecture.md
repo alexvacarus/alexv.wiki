@@ -10,6 +10,7 @@ The two-tier is based on Client Server architecture. The two-tier architecture i
 **Disadvantages:**
 1. In two tier architecture application performance will be degrade upon increasing the users.
 2. Cost-ineffective.
+![](iVBORw0KGgoAAAANSUhEUgAAAVgAAAHECAYAAAB8yDJ4AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAHoXSURBVHhe7b0HmBTXlfbfCrY32Ov)
 
 ***
 
@@ -39,3 +40,4 @@ Three-tier architecture typically comprise a presentation tier, a business or da
 
 **Disadvantages**
 1.    Increase Complexity/Effort
+
