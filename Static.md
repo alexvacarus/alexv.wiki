@@ -22,3 +22,19 @@ Other differences:
 ***
 
 * We cannot override a static method because in overriding the methods are resolved at runtime whereas static methods are resolved at compile time.
+
+***
+
+Things you can mark as static:
+* Methods
+* Variables
+* A class nested within another class, but not within a method
+* Initialization blocks
+
+Things you can’t mark as static:
+* Constructors (makes no sense; a constructor is used only to create instances)
+* Classes (unless they are nested)
+* Interfaces (unless they are nested)
+* Method local inner classes (not on the OCA 8 exam)
+* Inner class methods and instance variables (not on the OCA 8 exam)
+* Local variables
