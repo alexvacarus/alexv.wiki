@@ -1,4 +1,4 @@
-##LINEAR##
+### LINEAR
 ```
 static void bubbleSort(int[] arr) {
    int n = arr.length;  
@@ -16,7 +16,7 @@ static void bubbleSort(int[] arr) {
 }  
 ```
 
-##RECURSIVE##
+### RECURSIVE
 ```
 static void bubbleSort(int arr[], int n) 
     { 
