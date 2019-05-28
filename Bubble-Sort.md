@@ -1,5 +1,5 @@
 ### LINEAR
-```
+```java
 static void bubbleSort(int[] arr) {
    int n = arr.length;  
    int temp = 0;  
@@ -17,7 +17,7 @@ static void bubbleSort(int[] arr) {
 ```
 
 ### RECURSIVE
-```
+```java
 static void bubbleSort(int arr[], int n) 
     { 
         // Base case 
