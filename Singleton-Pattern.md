@@ -1,5 +1,5 @@
 
-```
+```java
 class Singleton{
     public String str;
     private static Singleton singletonInstance;
