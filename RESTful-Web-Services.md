@@ -17,14 +17,14 @@
 * Works on Uniform interface.
 
 ## **What are the core components of HTTP request and HTTP response?**
-### The core components that come under **HTTP Request **are:
+### The core components that come under HTTP Request are:
 * Verb: Includes methods like GET, PUT, POST, etc.
 * Uniform Resource Identifier for identifying the resources available on the server.
 * HTTP Version for specifying the HTTP version.
 * HTTP Request header for containing the information about the data.
 * HTTP Request body that contains the representation of the resources in use.
 
-### The core components that come under **HTTP Response** are:
+### The core components that come under HTTP Response are:
 * Request Code: This contains various codes which determine the status of the server response.
 * HTTP Version for specifying the HTTP version.
 * HTTP Response header for containing the information about the data.
