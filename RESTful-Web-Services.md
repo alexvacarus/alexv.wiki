@@ -32,11 +32,11 @@
 
 ## Enlist some of the HTTP methods with description.
 Mentioned below is the list of HTTP methods with their descriptions:
-**GET**: This is a read only operation which fetches the list of users on the server.
-**PUT**: This operation is used for the creation of any new resource on the server.
-**POST**: This operation is used for updating an old resource or for creating a new resource.
-**DELETE**: As the name suggests, this operation is used for deleting any resource on the server.
-**OPTIONS**: This operation fetches the list of any supported options of resources that are available on the server.
+* **GET**: This is a read only operation which fetches the list of users on the server.
+* **PUT**: This operation is used for the creation of any new resource on the server.
+* **POST**: This operation is used for updating an old resource or for creating a new resource.
+* **DELETE**: As the name suggests, this operation is used for deleting any resource on the server.
+* **OPTIONS**: This operation fetches the list of any supported options of resources that are available on the server.
 
 ## What is the difference between PUT method and POST method?
 * The major difference between the PUT and POST method is that the result generated with PUT method is always same no matter how many times the operation is performed. 
@@ -45,7 +45,7 @@ Mentioned below is the list of HTTP methods with their descriptions:
 ## What are HTTP status codes? Enlist few with meaning.
 HTTP status codes basically are the representation of the status of the task that has been performed on the server, with the mode of some codes. Every code has their own meaning.
 * Some of the HTTP status codes with their meaning are as follows:
-**Code 200:** This indicates success.
-**Code 201:** This indicates resource has been successfully created.
-**Code 204:** This indicates that there is no content in the response body.
-**Code 404:** This indicates that there is no method available.
+* **Code 200:** This indicates success.
+* **Code 201:** This indicates resource has been successfully created.
+* **Code 204:** This indicates that there is no content in the response body.
+* **Code 404:** This indicates that there is no method available.
