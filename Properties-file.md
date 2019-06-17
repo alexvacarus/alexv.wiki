@@ -2,7 +2,7 @@
 
 * If you change the value in the properties file, you don't need to recompile the java class. So, it makes the application easy to manage. It is used to store information which is to be changed frequently.
 
-```
+``` Java
 import java.util.*;  
 import java.io.*;  
 public class Test {  
