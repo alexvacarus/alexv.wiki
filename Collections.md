@@ -9,12 +9,12 @@ Collection Framework is a combination of classes and interface, which is used to
 
 ## **What are the basic interfaces of Java Collections Framework?**
 * **Collection** is the root of the collection hierarchy. A collection represents a group of objects known as its elements. The Java platform doesn’t provide any direct implementations of this interface.
-```
+``` Java
 public interface List<E> extends Collection<E>  
 ```
 
 * **Set**is a collection that cannot contain duplicate elements. This interface models the mathematical set abstraction and is used to represent sets, such as the deck of cards.
-```
+``` Java
 public interface Set<E> extends Collection<E>  
 ```
 
@@ -46,7 +46,7 @@ We can use Collections.synchronizedCollection(Collection c) to get a synchronize
 
 ## **While passing a Collection as argument to a function, how can we make sure the function will not be able to modify it?**
 * We can create a read-only collection using 
-```
+``` Java
 Collections.unmodifiableCollection(Collection c) 
 ```
 method before passing it as argument, this will make sure that any operation to change the collection will throw **UnsupportedOperationException**.
