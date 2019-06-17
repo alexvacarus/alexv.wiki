@@ -1,7 +1,7 @@
 [Generics example](https://www.tutorialspoint.com/java/java_generics.htm)
 
 ## **Generic Methods**
-```
+``` Java
 public static < E > void printArray( E[] inputArray ) {
       // Display array elements
       for(E element : inputArray) {
@@ -12,7 +12,7 @@ public static < E > void printArray( E[] inputArray ) {
 ```
 
 ## **Generic Classes**
-```
+``` Java
 public class Box<T> {
    private T t;
 
