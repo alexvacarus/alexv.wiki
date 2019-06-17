@@ -8,7 +8,7 @@ Threads can be created by using two mechanisms :
 * A thread begins its life inside run() method. 
 * We create an object of our new class and call start() method to start the execution of a thread. 
 * Start() invokes the run() method on the Thread object.
-```
+``` java
 // Java code for thread creation by extending 
 // the Thread class 
 class MultithreadingDemo extends Thread 
@@ -49,7 +49,7 @@ public class Multithread
 **Thread creation by implementing the Runnable Interface**
 * We create a new class which implements java.lang.Runnable interface and override run() method. 
 * Then we instantiate a Thread object and call start() method on this object.
-```
+``` Java
 // Java code for thread creation by implementing 
 // the Runnable Interface 
 class MultithreadingDemo implements Runnable 
