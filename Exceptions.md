@@ -11,3 +11,5 @@ Errors are not subject to the Catch or Specify Requirement. Errors are those exc
 Runtime exceptions are not subject to the Catch or Specify Requirement. Runtime exceptions are those indicated by RuntimeException and its subclasses.
 
 **Errors and runtime exceptions are collectively known as unchecked exceptions.**
+
+![](https://static.javatpoint.com/images/throwable.png)
