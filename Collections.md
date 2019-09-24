@@ -17,6 +17,7 @@ public interface List<E> extends Collection<E>
 ``` Java
 public interface Set<E> extends Collection<E>  
 ```
+Implementing Clasees: AbstractSet, ConcurrentSkipListSet, CopyOnWriteArraySet, EnumSet, HashSet, JobStateReasons, LinkedHashSet, TreeSet
 
 * **List** is an ordered collection and can contain duplicate elements. You can access any element from it’s index. List is more like array with dynamic length.
 
