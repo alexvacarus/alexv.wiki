@@ -12,6 +12,7 @@ Error is irrecoverable e.g. OutOfMemoryError, VirtualMachineError, AssertionErro
 
 ***
 **LONG VERSION**
+
 An **exception** is an event, which occurs during the execution of a program, that disrupts the normal flow of the program's instructions.
 Creating an exception object and handing it to the runtime system is called **throwing an exception**.
 
