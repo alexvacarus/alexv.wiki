@@ -14,7 +14,7 @@ public interface List<E> extends Collection<E>
 ```
 
 * **Set** is a collection that cannot contain duplicate elements. This interface models the mathematical set abstraction and is used to represent sets, such as the deck of cards.
-Implementing Clasees: AbstractSet, ConcurrentSkipListSet, CopyOnWriteArraySet, EnumSet, HashSet, JobStateReasons, LinkedHashSet, TreeSet
+- Implementing Classes: HashSet, LinkedHashSet, TreeSet, EnumSet
 ``` Java
 public interface Set<E> extends Collection<E>  
 ```
