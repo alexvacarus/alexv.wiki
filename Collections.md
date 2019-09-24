@@ -13,7 +13,7 @@ Collection Framework is a combination of classes and interface, which is used to
 public interface List<E> extends Collection<E>  
 ```
 
-* **Set**is a collection that cannot contain duplicate elements. This interface models the mathematical set abstraction and is used to represent sets, such as the deck of cards.
+* **Set** is a collection that cannot contain duplicate elements. This interface models the mathematical set abstraction and is used to represent sets, such as the deck of cards.
 ``` Java
 public interface Set<E> extends Collection<E>  
 ```
