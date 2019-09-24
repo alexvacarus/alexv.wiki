@@ -3,8 +3,10 @@ Creating an exception object and handing it to the runtime system is called **th
 
 ## The Three Kinds of Exceptions
 **_Checked exceptions_** are subject to the Catch or Specify Requirement. All exceptions are checked exceptions, except for those indicated by Error, RuntimeException, and their subclasses.
+
 **_Error_** - these are exceptional conditions that are external to the application, and that the application usually cannot anticipate or recover from. For example, suppose that an application successfully opens a file for input, but is unable to read the file because of a hardware or system malfunction. The unsuccessful read will throw java.io.IOError.
 Errors are not subject to the Catch or Specify Requirement. Errors are those exceptions indicated by _Error_ and its subclasses.
+
 **_Runtime exception_** - these are exceptional conditions that are internal to the application, and that the application usually cannot anticipate or recover from.
 Runtime exceptions are not subject to the Catch or Specify Requirement. Runtime exceptions are those indicated by RuntimeException and its subclasses.
 
