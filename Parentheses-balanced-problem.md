@@ -9,7 +9,7 @@ Output: Not Balanced
 
 ***
 
-`
+``` Java
 // Java program for checking 
 // balanced Parenthesis 
 
@@ -133,5 +133,4 @@ public class BalancedParan
 	} 
 
 } 
-
-`
+```
