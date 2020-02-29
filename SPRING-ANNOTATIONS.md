@@ -32,11 +32,11 @@ Here's a quick overview of a few of these annotations:
 * We use @Primary to give higher preference to a bean when there are multiple beans of the same type.
 
 ***
-### Prototype - SCOPE
+### @Prototype - SCOPE
 * Scopes a single bean definition to any number of object instances.
 
 ***
-### Qualifier
+### @Qualifier
 * There may be a situation when you create more than one bean of the same ype and want to wire only one of them with a property, in such case you can use @Qualifier annotation along with @Autowired to remove the confusion by specifying which exact bean will be wired.
 
 ***
@@ -50,7 +50,7 @@ Here's a quick overview of a few of these annotations:
 * The affected bean property must be populated at configuration time, through an explicit property value in bean definition or through autowiring.
 
 ***
-### RestController
+### @RestController
 * @RestController is a specialized version of the controller. It includes the @Controller and @ResponseBody annotations and as a result, simplifies the controller implementation.
 
 ***
@@ -59,7 +59,7 @@ Here's a quick overview of a few of these annotations:
 * We mark beans with @Service to indicate that it's holding the business logic. So there's no any other specialty except using it in the service layer.
 
 ***
-### Session - SCOPE
+### @Session - SCOPE
 * Scopes a single bean definition to the lifecycle of a HTTP Session. Only valid in the context of a web-aware Spring ApplicationContext.
 
 ***
