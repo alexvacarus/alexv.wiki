@@ -1,7 +1,7 @@
 **MVC Pattern** stands for Model-View-Controller Pattern. This pattern is used to separate application's concerns.
 
-### CLIENT -> ### SERVER     -> ### DATABASE
-### VIEW   -> ### CONTROLLER -> ### MODEL
+### CLIENT -> SERVER      ->  DATABASE
+### VIEW   -> CONTROLLER  -> MODEL
 
 **Model**
 * Adding and retrieving items from DB
