@@ -75,3 +75,32 @@ private int partition(int arr[], int begin, int end) {
     return i+1;
 }
 ```
+
+
+***
+
+## **Algorithm Analysis**
+###  Time Complexity
+* In the best case, the algorithm will divide the list into two equal size sub-lists. So, the first iteration of the full n-sized list needs O(n). Sorting the remaining two sub-lists with n/2 elements takes 2*O(n/2) each. As a result, the QuickSort algorithm has the complexity of O(n log n).
+
+* In the worst case, the algorithm will select only one element in each iteration, so O(n) + O(n-1) + … + O(1), which is equal to O(n2).
+
+* On the average QuickSort has O(n log n) complexity, making it suitable for big data volumes.
+
+## **QuickSort vs MergeSort**
+* Let's discuss in which cases we should choose QuickSort over MergeSort.
+
+* Although both Quicksort and Mergesort have an average time complexity of O(n log n), Quicksort is the preferred algorithm, as it has an O(log(n)) space complexity. Mergesort, on the other hand, requires O(n) extra storage, which makes it quite expensive for arrays.
+
+* Quicksort requires to access different indices for its operations, but this access is not directly possible in linked lists, as there are no continuous blocks; therefore to access an element we have to iterate through each node from the beginning of the linked list. Also, Mergesort is implemented without extra space for LinkedLists.
+
+* In such case, overhead increases for Quicksort and Mergesort is generally preferred.
+
+##  Conclusion
+* Quicksort is an elegant sorting algorithm that is very useful in most cases.
+
+* It’s generally an “in-place” algorithm, with the average time complexity of O(n log n).
+
+* Another interesting point to mention is that Java’s Arrays.sort() method uses Quicksort for sorting arrays of primitives. The implementation uses two pivots and performs much better than our simple solution, that is why for production code it's usually better to use library methods.
+
+* As always, the code for the implementation of this algorithm can be found over on our GitHub repository.
