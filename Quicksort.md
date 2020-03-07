@@ -1,0 +1,70 @@
+## QuickSort
+* Like Merge Sort, QuickSort is a Divide and Conquer algorithm. It picks an element as pivot and partitions the given array around the picked pivot. There are many different versions of quickSort that pick pivot in different ways.
+
+*  It has an average **O(n log n)** complexity and it’s one of the most used sorting algorithms, especially for big data volumes.
+
+* The key process in quickSort is partition(). Target of partitions is, given an array and an element x of array as pivot, put x at its correct position in sorted array and put all smaller elements (smaller than x) before x, and put all greater elements (greater than x) after x. All this should be done in linear time.
+
+
+***
+### **Algorithm Steps**
+* We choose an element from the list, called the pivot. We'll use it to divide the list into two sub-lists.
+* We reorder all the elements around the pivot – the ones with smaller value are placed before it, and all the elements greater than the pivot after it. After this step, the pivot is in its final position. This is the important partition step.
+* We apply the above steps recursively to both sub-lists on the left and right of the pivot.
+* As we can see, quicksort is naturally a recursive algorithm, like every divide and conquer approach.
+
+Let’s take a simple example in order to better understand this algorithm.
+
+Arr[] = {5, 9, 4, 6, 5, 3}
+1. Let's suppose we pick 5 as the pivot for simplicity
+2. We'll first put all elements less than 5 in the first position of the array: {3, 4, 5, 6, 5, 9}
+3. We'll then repeat it for the left sub-array {3,4}, taking 3 as the pivot
+4. There are no elements less than 3
+5. We apply quicksort on the sub-array in the right of the pivot, i.e. {4}
+6. This sub-array consists of only one sorted element
+7. We continue with the right part of the original array, {6, 5, 9} until we get the final ordered array
+
+### **Choosing the Optimal Pivot**
+* The crucial point in QuickSort is to choose the best pivot. The middle element is, of course, the best, as it would divide the list into two equal sub-lists.
+
+* But finding the middle element from an unordered list is difficult and time-consuming, that is why we take as pivot the first element, the last element, the median or any other random element.
+
+### **Implementation in Java**
+* The first method is quickSort() which takes as parameters the array to be sorted, the first and the last index. First, we check the indices and continue only if there are still elements to be sorted.
+
+* We get the index of the sorted pivot and use it to recursively call partition() method with the same parameters as the quickSort() method, but with different indices:
+
+`public void quickSort(int arr[], int begin, int end) {`
+    `if (begin < end) {`
+        `int partitionIndex = partition(arr, begin, end);`
+ 
+        `quickSort(arr, begin, partitionIndex-1);`
+        `quickSort(arr, partitionIndex+1, end);`
+    `}`
+`}`
+
+* Let's continue with the partition() method. For simplicity, this function takes the last element as the pivot. Then, checks each element and swaps it before the pivot if its value is smaller.
+
+* By the end of the partitioning, all elements less then the pivot are on the left of it and all elements greater then the pivot are on the right of it. The pivot is at its final sorted position and the function returns this position:
+
+
+`private int partition(int arr[], int begin, int end) {
+    int pivot = arr[end];
+    int i = (begin-1);
+ 
+    for (int j = begin; j < end; j++) {
+        if (arr[j] <= pivot) {
+            i++;
+ 
+            int swapTemp = arr[i];
+            arr[i] = arr[j];
+            arr[j] = swapTemp;
+        }
+    }
+ 
+    int swapTemp = arr[i+1];
+    arr[i+1] = arr[end];
+    arr[end] = swapTemp;
+ 
+    return i+1;
+}`
