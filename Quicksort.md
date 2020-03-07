@@ -29,12 +29,15 @@ Arr[] = {5, 9, 4, 6, 5, 3}
 
 * But finding the middle element from an unordered list is difficult and time-consuming, that is why we take as pivot the first element, the last element, the median or any other random element.
 
+
+***
+
 ### **Implementation in Java**
 * The first method is quickSort() which takes as parameters the array to be sorted, the first and the last index. First, we check the indices and continue only if there are still elements to be sorted.
 
 * We get the index of the sorted pivot and use it to recursively call partition() method with the same parameters as the quickSort() method, but with different indices:
 
-`
+``` Java
 public void quickSort(int arr[], int begin, int end) {
     if (begin < end) {
         int partitionIndex = partition(arr, begin, end);
@@ -43,14 +46,14 @@ public void quickSort(int arr[], int begin, int end) {
         quickSort(arr, partitionIndex+1, end);
     }
 }
-`
+```
 
 * Let's continue with the partition() method. For simplicity, this function takes the last element as the pivot. Then, checks each element and swaps it before the pivot if its value is smaller.
 
 * By the end of the partitioning, all elements less then the pivot are on the left of it and all elements greater then the pivot are on the right of it. The pivot is at its final sorted position and the function returns this position:
 
 
-`
+``` Java
 private int partition(int arr[], int begin, int end) {
     int pivot = arr[end];
     int i = (begin-1);
@@ -71,4 +74,4 @@ private int partition(int arr[], int begin, int end) {
  
     return i+1;
 }
-`
+```
