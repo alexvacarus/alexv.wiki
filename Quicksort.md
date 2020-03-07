@@ -34,21 +34,24 @@ Arr[] = {5, 9, 4, 6, 5, 3}
 
 * We get the index of the sorted pivot and use it to recursively call partition() method with the same parameters as the quickSort() method, but with different indices:
 
-`public void quickSort(int arr[], int begin, int end) {`
-    `if (begin < end) {`
-        `int partitionIndex = partition(arr, begin, end);`
+`
+public void quickSort(int arr[], int begin, int end) {
+    if (begin < end) {
+        int partitionIndex = partition(arr, begin, end);
  
-        `quickSort(arr, begin, partitionIndex-1);`
-        `quickSort(arr, partitionIndex+1, end);`
-    `}`
-`}`
+        quickSort(arr, begin, partitionIndex-1);
+        quickSort(arr, partitionIndex+1, end);
+    }
+}
+`
 
 * Let's continue with the partition() method. For simplicity, this function takes the last element as the pivot. Then, checks each element and swaps it before the pivot if its value is smaller.
 
 * By the end of the partitioning, all elements less then the pivot are on the left of it and all elements greater then the pivot are on the right of it. The pivot is at its final sorted position and the function returns this position:
 
 
-`private int partition(int arr[], int begin, int end) {
+`
+private int partition(int arr[], int begin, int end) {
     int pivot = arr[end];
     int i = (begin-1);
  
@@ -67,4 +70,5 @@ Arr[] = {5, 9, 4, 6, 5, 3}
     arr[end] = swapTemp;
  
     return i+1;
-}`
+}
+`
