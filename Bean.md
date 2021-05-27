@@ -7,10 +7,3 @@
 * Normally, we create objects with their classes' constructors
 
 * Instead of constructing dependencies by itself, an object can retrieve its dependencies from an IoC container. All we need to do is to provide the container with appropriate configuration metadata.
-
-* First off, let's decorate the Company class with the @Component annotation
-* Then create the @Configurtion class
-
-* The configuration class produces a bean of type Address. It also carries the @ComponentScan annotation, which instructs the container to looks for beans in the package containing the Company class.
-
-* When a Spring IoC container constructs objects of those types, all the objects are called Spring beans as they are managed by the IoC container.
