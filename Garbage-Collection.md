@@ -30,3 +30,6 @@ The primary drawback to garbage collection is that it freezes all active threads
 
 A full garbage collection cycle will run for several seconds -- or potentially even several minutes. Furthermore, garbage collection routines can't be scheduled. Imagine you're running a high-volume trading program. Now imagine a garbage collection routine happening two minutes before the stock market closes. A stop-the-world event on the JVM at that moment in time would lead to a large number of unhappy application users.
 
+## 6) What Happens When There Is Not Enough Heap Space to Accommodate Storage of New Objects?
+If there is no memory space for creating a new object in Heap, Java Virtual Machine throws OutOfMemoryError or more specifically java.lang.OutOfMemoryError heap space.
+
