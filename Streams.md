@@ -44,3 +44,5 @@ public class StreamBuilders {
      }
 }
 ```
+
+* Another important distinction from collections is that streams are inherently lazily loaded and processed.
