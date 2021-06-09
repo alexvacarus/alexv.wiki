@@ -6,12 +6,16 @@
 
 * For instance, the Runnable interface is a functional interface, so instead of:
 
-`Thread thread = new Thread(new Runnable() {`
-    `public void run() {`
-        `System.out.println("Hello World!");`
-    `}`
-`});`
+``` Java
+Thread thread = new Thread(new Runnable() {
+    public void run() {
+        System.out.println("Hello World!");
+    }
+});
+```
 
 * We could simply do:
 
-`Thread thread = new Thread(() -> System.out.println("Hello World!"));`
+``` Java
+Thread thread = new Thread(() -> System.out.println("Hello World!"));
+```
