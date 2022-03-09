@@ -16,7 +16,7 @@
 Session bean contains business logic that can be invoked by local, remote or webservice client.
 Session beans are of three types: **stateful, stateless, and singleton.**
 
-**Stateful Session Beans**
+* **Stateful Session Beans**
 
 The state of an object consists of the values of its instance variables. In a stateful session bean, the instance variables represent the state of a unique client/bean session. Because the client interacts (“talks”) with its bean, this state is often called the conversational state.
 
@@ -24,7 +24,7 @@ As its name suggests, a session bean is similar to an interactive session. A ses
 
 The state is retained for the duration of the client/bean session. If the client removes the bean, the session ends and the state disappears. This transient nature of the state is not a problem, however, because when the conversation between the client and the bean ends, there is no need to retain the state.
 
-**Stateless Session Beans**
+* **Stateless Session Beans**
 
 A stateless session bean does not maintain a conversational state with the client. When a client invokes the methods of a stateless bean, the bean’s instance variables may contain a state specific to that client but only for the duration of the invocation. When the method is finished, the client-specific state should not be retained. Clients may, however, change the state of instance variables in pooled stateless beans, and this state is held over to the next invocation of the pooled stateless bean. Except during method invocation, all instances of a stateless bean are equivalent, allowing the EJB container to assign an instance to any client. That is, the state of a stateless session bean should apply across all clients.
 
@@ -32,7 +32,7 @@ Because they can support multiple clients, stateless session beans can offer bet
 
 A stateless session bean can implement a web service, but a stateful session bean cannot.
 
-**Singleton Session Beans**
+* **Singleton Session Beans**
 
 A singleton session bean is instantiated once per application and exists for the lifecycle of the application. Singleton session beans are designed for circumstances in which a single enterprise bean instance is shared across and concurrently accessed by clients.
 
