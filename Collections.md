@@ -16,7 +16,7 @@ Collection Framework is a combination of classes and interface, which is used to
 public interface Set<E> extends Collection<E>  
 ```
 * **Set** is a collection that cannot contain duplicate elements. This interface models the mathematical set abstraction and is used to represent sets, such as the deck of cards.
-- Implementing Classes: HashSet, LinkedHashSet, TreeSet, EnumSet
+* Implementing Classes: HashSet, LinkedHashSet, TreeSet, EnumSet
 
 ***
 
@@ -24,7 +24,7 @@ public interface Set<E> extends Collection<E>
 public interface List<E> extends Collection<E>  
 ```
 * **List** is an ordered collection and can contain duplicate elements. You can access any element from it’s index. List is more like array with dynamic length
-Implementing classes: ArrayList, LinkedList, Stack, Vector
+* Implementing classes: ArrayList, LinkedList, Stack, Vector
 
 ***
 
@@ -32,7 +32,7 @@ Implementing classes: ArrayList, LinkedList, Stack, Vector
 public interface Map<K,V>
 ```
 * A **Map** is an object that maps keys to values. A map cannot contain duplicate keys: Each key can map to at most one value. IT DOES NOT EXTEND COLLECTIONS. IT IS PART OF THE COLLECTIONS FRAMEWORK. 
-Implementing classes: ConcurrentHashMap, HashMap, Hashtable, TreeMap
+* Implementing classes: ConcurrentHashMap, HashMap, Hashtable, TreeMap
 
 -- Although Map interface and it’s implementations are part of Collections Framework, Map are not collections and collections are not Map.
 
