@@ -10,17 +10,23 @@ Collection Framework is a combination of classes and interface, which is used to
 ## **What are the basic interfaces of Java Collections Framework?**
 * **Collection** is the root of the collection hierarchy. A collection represents a group of objects known as its elements. The Java platform doesn’t provide any direct implementations of this interface.
 
+***
+
 ``` Java
 public interface Set<E> extends Collection<E>  
 ```
 * **Set** is a collection that cannot contain duplicate elements. This interface models the mathematical set abstraction and is used to represent sets, such as the deck of cards.
 - Implementing Classes: HashSet, LinkedHashSet, TreeSet, EnumSet
 
+***
+
 ``` Java
 public interface List<E> extends Collection<E>  
 ```
 * **List** is an ordered collection and can contain duplicate elements. You can access any element from it’s index. List is more like array with dynamic length
 Implementing classes: ArrayList, LinkedList, Stack, Vector
+
+***
 
 ```Java
 public interface Map<K,V>
@@ -31,6 +37,8 @@ Implementing classes: ConcurrentHashMap, HashMap, Hashtable, TreeMap
 -- Although Map interface and it’s implementations are part of Collections Framework, Map are not collections and collections are not Map.
 
 -- If Map extends Collection interface, then where are the elements? Map contains key-value pairs and it provides methods to retrieve list of Keys or values as Collection but it doesn’t fit into the “group of elements” paradigm.
+
+***
 
 Some other interfaces are **Queue**, **Dequeue**, **Iterator**, **SortedSet**, **SortedMap** and **ListIterator**.
 
