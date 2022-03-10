@@ -56,6 +56,6 @@ In order to function as a JavaBean class, an object class must obey certain conv
 
 The required conventions are as follows:
 
-* The class must have a **public default constructor (with no arguments)**. This allows easy instantiation within editing and activation frameworks.
-* The class properties must be accessible using **get, set, is** (can be used for boolean properties instead of get), to and other methods (so-called accessor methods and mutator methods) according to a standard naming convention. This allows easy automated inspection and updating of bean state within frameworks, many of which include custom editors for various types of properties. Setters can have one or more arguments.
-* **The class should be serializable**. (This allows applications and frameworks to reliably save, store, and restore the bean's state in a manner independent of the VM and of the platform.)
+* All properties are private (use getters/setters)
+* A public no-argument constructor
+* Implements Serializable.
