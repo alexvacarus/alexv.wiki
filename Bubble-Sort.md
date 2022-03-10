@@ -27,8 +27,7 @@ static void bubbleSort(int arr[], int n)
             return; 
        
         // One pass of bubble sort. After 
-        // this pass, the largest element 
-        // is moved (or bubbled) to end. 
+        // this pass, the largest element is moved to end. 
         for (int i=0; i<n-1; i++) 
             if (arr[i] > arr[i+1]) 
             { 
