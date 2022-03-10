@@ -1,6 +1,4 @@
-The original Builder Design Pattern introduced by GoF focuses on abstraction and is very good when dealing with complex objects, however, the design is a little complicated.
-
-Joshua Bloch, in his book Effective Java, introduced an improved version of the builder pattern which is clean, highly readable (because it makes use of fluent design) and easy to use from client's perspective. In this example, we'll discuss that version.
+The original Builder Design Pattern is very good when dealing with complex objects, however, the design is a little complicated.
 
 This example has only one class, BankAccount which contains a builder as a static inner class:
 
