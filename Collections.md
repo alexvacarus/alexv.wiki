@@ -21,7 +21,11 @@ public interface List<E> extends Collection<E>
 ```
 * **List** is an ordered collection and can contain duplicate elements. You can access any element from it’s index. List is more like array with dynamic length.
 
-* A **Map** is an object that maps keys to values. A map cannot contain duplicate keys: Each key can map to at most one value. IT DOES NOT EXTEND COLLECTIONS. IT IS PART OF THE COLLECTIONS FRAMEWORK.
+```Java
+public interface Map<K,V>
+```
+* A **Map** is an object that maps keys to values. A map cannot contain duplicate keys: Each key can map to at most one value. IT DOES NOT EXTEND COLLECTIONS. IT IS PART OF THE COLLECTIONS FRAMEWORK. 
+Implementing classes: ConcurrentHashMap, HashMap, Hashtable, TreeMap
 
 -- Although Map interface and it’s implementations are part of Collections Framework, Map are not collections and collections are not Map.
 
