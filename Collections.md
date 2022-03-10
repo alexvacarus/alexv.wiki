@@ -76,7 +76,7 @@ method before passing it as argument, this will make sure that any operation to 
 * Stack is a class that extends Vector whereas Queue is an interface.
 
 ## **Which collection classes are thread-safe?**
-* **Vector**, **Hashtable**, **Properties **and **Stack **are synchronized classes, so they are thread-safe and can be used in multi-threaded environment. 
+* **Vector**, **Hashtable**, **Properties** and **Stack** are synchronized classes, so they are thread-safe and can be used in multi-threaded environment. 
 
 ## **What is an Iterator?**
 * Iterator interface provides methods to iterate over any Collection. 
