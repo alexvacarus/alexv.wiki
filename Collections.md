@@ -34,9 +34,8 @@ public interface Map<K,V>
 * A **Map** is an object that maps keys to values. A map cannot contain duplicate keys: Each key can map to at most one value. IT DOES NOT EXTEND COLLECTIONS. IT IS PART OF THE COLLECTIONS FRAMEWORK. 
 * Implementing classes: ConcurrentHashMap, HashMap, Hashtable, TreeMap
 
--- Although Map interface and it’s implementations are part of Collections Framework, Map are not collections and collections are not Map.
+* Although Map interface and it’s implementations are part of Collections Framework, Map are not collections and collections are not Map.
 
--- If Map extends Collection interface, then where are the elements? Map contains key-value pairs and it provides methods to retrieve list of Keys or values as Collection but it doesn’t fit into the “group of elements” paradigm.
 
 ***
 
