@@ -5,7 +5,7 @@ As we've seen, we can retrieve an element from a HashMap by its key. One approac
 
 With HashMap, we can achieve an average time complexity of O(1) for the put and get operations and space complexity of O(n). Let's see how that works.
 
-* The Hash Code and Equals *
+**The Hash Code and Equals**
 Instead of iterating over all its elements, HashMap attempts to calculate the position of a value based on its key.
 
 HashMap stores elements in so-called buckets and the number of buckets is called capacity.
