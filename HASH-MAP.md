@@ -8,8 +8,8 @@ With HashMap, we can achieve an average time complexity of O(1) for the put and 
 **The Hash Code and Equals**
 Instead of iterating over all its elements, HashMap attempts to calculate the position of a value based on its key.
 
-HashMap stores elements in so-called buckets and the number of buckets is called capacity.
+**HashMap stores elements in so-called buckets and the number of buckets is called capacity.**
 
-When we put a value in the map, the key's hashCode() method is used to determine the bucket in which the value will be stored.
+**When we put a value in the map, the key's hashCode() method is used to determine the bucket in which the value will be stored.**
 
-To retrieve the value, HashMap calculates the bucket in the same way – using hashCode(). Then it iterates through the objects found in that bucket and use key's equals() method to find the exact match.
+**To retrieve the value, HashMap calculates the bucket in the same way – using hashCode(). Then it iterates through the objects found in that bucket and use key's equals() method to find the exact match.**
