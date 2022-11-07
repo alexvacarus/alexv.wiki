@@ -16,6 +16,10 @@ Here's a quick overview of a few of these annotations:
 * Can be used to autowire bean on the setter method, constructor, a property or methods.
 
 ***
+### Difference @Component / @Configuration + @Bean
+* @Bean is used to explicitly declare a single bean, rather than letting Spring do it automatically. It decouples the declaration of the bean from the class definition, and lets you create and configure beans exactly as you want.
+
+***
 ### @Configuration 
 * Indicates that a class declares one or more @Bean methods and may be processed by the Spring container to generate bean definitions and service requests for those beans at runtime
 
