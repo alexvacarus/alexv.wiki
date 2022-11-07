@@ -16,6 +16,10 @@ Here's a quick overview of a few of these annotations:
 * Can be used to autowire bean on the setter method, constructor, a property or methods.
 
 ***
+### @Configuration 
+* Indicates that a class declares one or more @Bean methods and may be processed by the Spring container to generate bean definitions and service requests for those beans at runtime
+
+***
 ### @Component
 * Spring Component annotation is used to denote a class as Component. 
 * It means that Spring framework will autodetect these classes for dependency injection when annotation-based configuration and classpath scanning is used. 
